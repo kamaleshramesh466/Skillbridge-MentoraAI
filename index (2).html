@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SkillBridge AI — Job & Career Centre</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div id="land">
+ <header class="top">
+  <div class="logo"><span class="mark">SB</span>SkillBridge AI</div>
+  <label class="sr" for="lang1" style="position:absolute;left:-9999px">Language</label>
+  <select id="lang1" class="langsel"></select>
+  <button class="btn" id="th1" aria-label="Toggle light or dark theme">Theme</button>
+  <button class="btn" data-auth="login">Log in</button>
+  <button class="btn pri" data-auth="signup">Sign up</button>
+ </header>
+ <div class="wrap">
+  <div class="hero">
+   <div>
+    <h1>Your skills. Your journey. Your future.</h1>
+    <p>SkillBridge AI helps students, graduates, job seekers and career changers find a path, see which skills they are missing, learn them in their own language, and prove what they can do.</p>
+    <div class="row"><button class="btn pri" data-auth="signup">Start building your path</button><a class="btn" href="#how" style="text-decoration:none">See how it works</a></div>
+   </div>
+   <div class="bridge" aria-label="The SkillBridge path">
+    <h3>From where you are to where you want to be</h3>
+    <div class="step"><span class="dot"></span>Tell us your background and goal</div>
+    <div class="step"><span class="dot"></span>Find the skills you are missing</div>
+    <div class="step"><span class="dot"></span>Follow a daily learning roadmap</div>
+    <div class="step todo"><span class="dot"></span>Build projects and prepare interviews</div>
+    <div class="step todo"><span class="dot"></span>Share a verified Career Passport</div>
+   </div>
+  </div>
+  <section class="blk"><h2>What you can do</h2><div class="grid" id="feat"></div></section>
+  <section class="blk" id="how"><h2>How it works</h2><div class="grid">
+   <div class="card"><h3>1. Create your profile</h3><p>Education, skills, interests, daily time and your preferred language.</p></div>
+   <div class="card"><h3>2. Discover and assess</h3><p>Explore careers and compare your skills with what each role needs.</p></div>
+   <div class="card"><h3>3. Learn every day</h3><p>Get a roadmap, daily missions and an AI tutor that adapts to you.</p></div>
+   <div class="card"><h3>4. Show your proof</h3><p>Projects, resume and interview practice feed your Career Passport.</p></div></div></section>
+  <section class="blk"><h2>13 languages</h2><div class="langs" id="langchips"></div></section>
+  <footer>SkillBridge AI · built for the DoraHacks Anna AI App Builder Hackathon · Phase 1-2 preview</footer>
+ </div>
+</div>
+
+<div id="app">
+ <div class="scrim" id="scrim"></div>
+ <aside id="side">
+  <div class="logo" style="margin:.2rem 0 1rem"><span class="mark">SB</span>SkillBridge AI</div>
+  <nav id="nav" aria-label="Main"></nav>
+  <div style="margin-top:auto;display:grid;gap:.5rem;padding-top:1rem">
+   <select id="lang2" class="langsel" aria-label="Language"></select>
+   <button class="btn" id="th2">Toggle theme</button>
+   <button class="btn" id="edit">Edit profile</button>
+   <button class="btn" id="logout">Log out</button>
+   <button class="btn" id="home">Back to landing page</button>
+  </div>
+ </aside>
+ <main>
+  <div class="mbar"><button class="btn" id="menu" aria-label="Open menu">Menu</button><strong id="mt"></strong></div>
+  <div class="content" id="view" tabindex="-1"></div>
+ </main>
+</div>
+<div class="modal" id="modal" hidden><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mh"><h2 id="mh"></h2><div id="mbody"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/script.js" defer></script>
+</body>
+</html>
